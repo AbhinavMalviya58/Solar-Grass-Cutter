@@ -3,6 +3,7 @@
   File: arduino/solar_grass_cutter.ino
 
   Features:
+  
   - Control rover (2 DC drive motors) and blade motor
   - Remote control via Bluetooth (HC-05 / HC-06)
   - Read battery voltage (for display/monitoring)
